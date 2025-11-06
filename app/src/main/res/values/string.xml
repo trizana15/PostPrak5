@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PostPrak5</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="hapus_post">Hapus Post</string>
+</resources>
